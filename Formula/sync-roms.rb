@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v4.18.0/sync_roms-4.18.0.tar.gz"
-  sha256 "643cb8774b0b4c3e25a7ae570ea3c6f6d6ec426f9374fbcb8cb096ecd4e8f96b"
+  url "https://github.com/kelsin/sync-roms/releases/download/v4.19.0/sync_roms-4.19.0.tar.gz"
+  sha256 "d5c5dbee7ef4a364527edd54c3033611add5be6c5037d02a478338970d18089d"
   license :cannot_represent
 
   depends_on "pillow"
@@ -13,13 +13,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: "pillow"
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/d7/7a/251809e37bf31f726f710424979f5b22ac8c2a4ce5f53fb4b70997ef398e/boto3-1.44.12-py3-none-any.whl"
-    sha256 "9f1cf241303edb523af912ebdc001e0563301d9ba8eef076d25fe9a8bfb6efaf"
+    url "https://files.pythonhosted.org/packages/c4/97/e5d4a734518c75fdede6c45a54612e73377a04f80888f362652b2c74434e/boto3-1.44.13-py3-none-any.whl"
+    sha256 "c3080e768d338da01228bdb937708a856a1f01d1a31d2ceaf5286a8f647e0624"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/eb/34/62d784f432cd59f23b5ee2022d371f12a1907c101998d771975f484c8d7f/botocore-1.44.12-py3-none-any.whl"
-    sha256 "d5df4cf868f2c4050999a0e6bc94e0a039017e719f4e27b2a8e87053856787b9"
+    url "https://files.pythonhosted.org/packages/2e/3e/28446680b3f373c705d188b3070d761d8ec1bd17eaa57614a1cb6eb4ab0e/botocore-1.44.13-py3-none-any.whl"
+    sha256 "9d7944b8c7f66c775756ae2ec26a4b903fa5c6f0aad1b58bf0d89e0a85913425"
   end
 
   resource "jmespath" do
@@ -48,8 +48,8 @@ class SyncRoms < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/5b/be/373cc7341f53bfd3acba3e5db62433fd960a45fcf73ad64a5f4d27e74910/platformdirs-4.14.8-py3-none-any.whl"
-    sha256 "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392"
+    url "https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl"
+    sha256 "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
   end
 
   resource "pygments" do
