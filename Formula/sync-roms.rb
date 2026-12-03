@@ -7,10 +7,11 @@ class SyncRoms < Formula
   sha256 "85ed70b070533e795317a090cf8bd0528faac16a10f1c3363bea7f57e53fb2de"
   license :cannot_represent
 
+  depends_on "cryptography"
   depends_on "pillow"
   depends_on "python@3.15"
 
-  pypi_packages exclude_packages: "pillow"
+  pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
     url "https://files.pythonhosted.org/packages/cf/1e/d8479fa75f6edaa7cf885ae99e433ecfa7157c7674870cec68fe5ecd28ad/boto3-1.44.17-py3-none-any.whl"
