@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.2.0/sync_roms-7.2.0.tar.gz"
-  sha256 "069aab72ba538cfe161487c30d624f2123f8cdf980c36906b59d8ae182ce7561"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.3.0/sync_roms-7.3.0.tar.gz"
+  sha256 "84a66dfdd2d18846d1e292b47f3ca6f754d1f35e8c3834f14b7847a0b7f95933"
   license :cannot_represent
 
   depends_on "cryptography"
