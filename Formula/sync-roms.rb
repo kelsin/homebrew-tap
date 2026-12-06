@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.3.0/sync_roms-7.3.0.tar.gz"
-  sha256 "84a66dfdd2d18846d1e292b47f3ca6f754d1f35e8c3834f14b7847a0b7f95933"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.4.0/sync_roms-7.4.0.tar.gz"
+  sha256 "13829d25444ba5d38febe022dd83f755e93cba59a0c669f4f801ec93f5b956ed"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -14,13 +14,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/14/ff/b6afdb80b12550d58f4fc0b6ba889bf944846c981c14de5f24c6626ee4fc/boto3-1.44.18-py3-none-any.whl"
-    sha256 "f5a718e7a500dbbaa4a229d64f60f3251f66b1d7923eafc7943ac35ffd156797"
+    url "https://files.pythonhosted.org/packages/96/6c/3e29cde4d4145bc5a9b550098694d8461b7c08f9925b37c92adc4d4e8b96/boto3-1.44.19-py3-none-any.whl"
+    sha256 "44a0df026f03730a3b075c0aa21262d2d8361d1457d6d9c86a038548f7e4b537"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/98/07/bcaaa60914561acd75f0414ad0cee98228324fc67ee59ceec29525301f06/botocore-1.44.18-py3-none-any.whl"
-    sha256 "300bc45095e810c5d915cefacdd6ea9ef786fe566aa4e221bf0449b4e0e95076"
+    url "https://files.pythonhosted.org/packages/00/d8/2fd3579cd466dc24fddb092a767ee2addfd36914765d3499b0a2dc531eae/botocore-1.44.19-py3-none-any.whl"
+    sha256 "9988f00452e58376f2836b27af8572747f14ac00a873b3f4132efeac9c0a12a0"
   end
 
   resource "jmespath" do
