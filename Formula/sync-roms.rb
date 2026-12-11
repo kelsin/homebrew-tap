@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.8.0/sync_roms-7.8.0.tar.gz"
-  sha256 "22905f252d06415cdc491a696d7bb86121dacdcda913ee08dfc543d7124218b0"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.9.0/sync_roms-7.9.0.tar.gz"
+  sha256 "f06d5633d85e2561ca388d089dac85f758d3976b15e6905aab30be88e5a19741"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -14,13 +14,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/88/03/a39748b1bc957f8a889eee9195f82d7ba97bdd156761201ce30990037df0/boto3-1.44.20-py3-none-any.whl"
-    sha256 "265f2d884f19486b4f809183a9d8a495b4f0559b4274bbc05b34466acea50274"
+    url "https://files.pythonhosted.org/packages/f1/7f/378d770ca6d6ffc347505d3e2561180c10132b7a915d98d6f265d362f610/boto3-1.44.22-py3-none-any.whl"
+    sha256 "f73f5901153695f79837f01ba36e2f59e7289bf55da489e752805940c8648278"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/18/c8/c3315be3f46e9e643142065eb8c719efb69124c2637da5884cda75beb212/botocore-1.44.20-py3-none-any.whl"
-    sha256 "666cf293158d80e7902cee3d1844c369a2e889e8d09f6cc1a67c93fa797b05f7"
+    url "https://files.pythonhosted.org/packages/86/20/8221d03c7af7a8f8a6f323858938fdcd63ec81cbff7de9409a360f3b1834/botocore-1.44.22-py3-none-any.whl"
+    sha256 "fa327eefd8859c23fd0c0bc9868044f7ae60c180044c88fca077f54d37679d54"
   end
 
   resource "jmespath" do
@@ -49,8 +49,8 @@ class SyncRoms < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl"
-    sha256 "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
+    url "https://files.pythonhosted.org/packages/30/d1/e53f93d1c9aa896c5ac3519fe96f159a04b7f2c141ffe44c5791014ea0ac/platformdirs-4.14.10-py3-none-any.whl"
+    sha256 "07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"
   end
 
   resource "pygments" do
