@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.12.0/sync_roms-7.12.0.tar.gz"
-  sha256 "b0633e0653056b244e6f0b536ae3b2767b5049b0ba6dbc5a7df91a84d6a75734"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.12.1/sync_roms-7.12.1.tar.gz"
+  sha256 "d1ae408f82f358bf1ded40396643ce00b210e43e3c598f60ac2ad0c1496616c0"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -49,8 +49,8 @@ class SyncRoms < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/f0/ac/48ca9fabb8b2c527c317c8cf5676b9e4fafac53b46608d88f7a09639003c/platformdirs-4.15.0-py3-none-any.whl"
-    sha256 "163c3011ee2daaa9d328c98cbab692058fc4e2e1a87493ce6297cb799624cfd7"
+    url "https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl"
+    sha256 "0240841bd188c9faa801d410c660650f3996f9e88c630ac94a3e7d9649f0b630"
   end
 
   resource "pygments" do
