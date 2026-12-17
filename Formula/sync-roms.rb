@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.12.1/sync_roms-7.12.1.tar.gz"
-  sha256 "d1ae408f82f358bf1ded40396643ce00b210e43e3c598f60ac2ad0c1496616c0"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.13.0/sync_roms-7.13.0.tar.gz"
+  sha256 "8b3cfa06769ac909846ca83467940507ee6594377dbd5b8bfcb565acff5109a0"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -14,13 +14,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/89/50/653a2948473562e1a8e6992262412c5760b3065c166fec339297c3618c15/boto3-1.45.0-py3-none-any.whl"
-    sha256 "20f5ccf84e3d75503cd15ecd8a2a4406aed0b2afcacf6fa254c02ca91f8358c1"
+    url "https://files.pythonhosted.org/packages/57/4f/08ea355686fc41c6ddda144a28d85162403f546360c5aa1db8e0941fa41e/boto3-1.45.1-py3-none-any.whl"
+    sha256 "d8fbe5594a579a03c796b0639ee73186c625c7ed631b157294fce5aa7c1d5bc7"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/78/23/19242f28a2215aa25476c84a8f960306b1fd69cb89c1587cec3699ad7954/botocore-1.45.0-py3-none-any.whl"
-    sha256 "7e6e691d806f1e055689cd11a2933669ed2fc92ca1e531d9b837db0d44684a6b"
+    url "https://files.pythonhosted.org/packages/37/02/88c7694ad5294031d838eccd76435e02fee730db8feb09368a00600d7b9e/botocore-1.45.1-py3-none-any.whl"
+    sha256 "d833853ec5bf8d2385d2dd5e322082503471c3061e3111bbb610cd42e6f041f8"
   end
 
   resource "jmespath" do
@@ -94,8 +94,8 @@ class SyncRoms < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl"
-    sha256 "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    url "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl"
+    sha256 "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435"
   end
 
   def install
