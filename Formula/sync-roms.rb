@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.15.0/sync_roms-7.15.0.tar.gz"
-  sha256 "a3231a4c751e551810004ae041b7317171da0b0fec3b51cb74fd7cd264a4ac65"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.16.0/sync_roms-7.16.0.tar.gz"
+  sha256 "561dd1b5824736f1d58ba630a3de2ec56a361141edbecf091a1e8c7b74b58213"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -29,8 +29,8 @@ class SyncRoms < Formula
   end
 
   resource "linkify-it-py" do
-    url "https://files.pythonhosted.org/packages/1f/83/e125b3abf61031699c393be8209a4f6aeda3e165d95bf50b52a3ba9e9118/linkify_it_py-2.2.1-py3-none-any.whl"
-    sha256 "ad74eb256c2a9512b08a6996607ab18f572a77b0b1b8ca89a39325be6d2a7be7"
+    url "https://files.pythonhosted.org/packages/31/9f/944a9eba0883a252ff71f5dcface420ceb0037d5394b51740e3c2d7ca96f/linkify_it_py-2.2.2-py3-none-any.whl"
+    sha256 "224df954e0a9409b6ec36ce0968edb9c1c882e1ba76ba0523b29065d5bedc3cd"
   end
 
   resource "markdown-it-py" do
