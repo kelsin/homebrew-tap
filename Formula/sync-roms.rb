@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.14.0/sync_roms-7.14.0.tar.gz"
-  sha256 "01ad27eaaff69da053c26ba6f82302c0f299fecf632a3b2438cdeaf9727e174c"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.15.0/sync_roms-7.15.0.tar.gz"
+  sha256 "a3231a4c751e551810004ae041b7317171da0b0fec3b51cb74fd7cd264a4ac65"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -14,13 +14,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/57/4f/08ea355686fc41c6ddda144a28d85162403f546360c5aa1db8e0941fa41e/boto3-1.45.1-py3-none-any.whl"
-    sha256 "d8fbe5594a579a03c796b0639ee73186c625c7ed631b157294fce5aa7c1d5bc7"
+    url "https://files.pythonhosted.org/packages/6c/8c/7038b8b7f940d4bdf9789a3059667f6681a011390546909814c72ec21468/boto3-1.45.2-py3-none-any.whl"
+    sha256 "d657bb4ad994863fe4887b0be689d1c68f269d8c5794a5c18dca8994eca1b350"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/37/02/88c7694ad5294031d838eccd76435e02fee730db8feb09368a00600d7b9e/botocore-1.45.1-py3-none-any.whl"
-    sha256 "d833853ec5bf8d2385d2dd5e322082503471c3061e3111bbb610cd42e6f041f8"
+    url "https://files.pythonhosted.org/packages/e6/0f/fd936a78098431494c176d4d42845ff0cd9ec12ddd79da1894e0b82834ce/botocore-1.45.2-py3-none-any.whl"
+    sha256 "6c9f7b49c613e695b5f1be5616b58f109978acbe3b6d9deba7ca073c02846e76"
   end
 
   resource "jmespath" do
@@ -34,13 +34,13 @@ class SyncRoms < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl"
-    sha256 "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa"
+    url "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl"
+    sha256 "54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad"
   end
 
   resource "mdit-py-plugins" do
-    url "https://files.pythonhosted.org/packages/4d/d3/d07e61326f150944ead0da9d0b39fb20d7fa367bbc951b10fca6bb1c7382/mdit_py_plugins-0.7.0-py3-none-any.whl"
-    sha256 "7f8e30403f3dd8bfe3afcdcbc6e61066d3f2e714167507b9c26eb385ec399353"
+    url "https://files.pythonhosted.org/packages/14/48/4e237c2bdf843b527a6f5ef23681974335ff92653b5729290d9d44539916/mdit_py_plugins-0.8.0-py3-none-any.whl"
+    sha256 "f8a0ef23a46fd7f647512f9df77b66aefeabd9909ac0fa384ccfa5619c06f31d"
   end
 
   resource "mdurl" do
