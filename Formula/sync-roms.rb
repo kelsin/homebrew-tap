@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.16.0/sync_roms-7.16.0.tar.gz"
-  sha256 "561dd1b5824736f1d58ba630a3de2ec56a361141edbecf091a1e8c7b74b58213"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.17.0/sync_roms-7.17.0.tar.gz"
+  sha256 "f6e86143eb03597773d8fa02fa1b953648957a67ae572980d8b7ec991ae5b5be"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -14,13 +14,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/6c/8c/7038b8b7f940d4bdf9789a3059667f6681a011390546909814c72ec21468/boto3-1.45.2-py3-none-any.whl"
-    sha256 "d657bb4ad994863fe4887b0be689d1c68f269d8c5794a5c18dca8994eca1b350"
+    url "https://files.pythonhosted.org/packages/d4/57/038ac933cbcfef4d9bd52c952f2eb1fd6d00cae7caa55ec7f768155a2327/boto3-1.45.6-py3-none-any.whl"
+    sha256 "c74d218881508c21cd38632e5dad9e916b5c6a85527d210fdf8450cc9e399faf"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/e6/0f/fd936a78098431494c176d4d42845ff0cd9ec12ddd79da1894e0b82834ce/botocore-1.45.2-py3-none-any.whl"
-    sha256 "6c9f7b49c613e695b5f1be5616b58f109978acbe3b6d9deba7ca073c02846e76"
+    url "https://files.pythonhosted.org/packages/0d/67/b9d2c539eb207be40f02c85bfbf95e4ce1191d4cf1c7b0a8211575c3cfee/botocore-1.45.6-py3-none-any.whl"
+    sha256 "60cb9947081ac55aff1c9a8de6adfb5e54a3684d927719c76ced6a3112d9c846"
   end
 
   resource "jmespath" do
@@ -29,8 +29,8 @@ class SyncRoms < Formula
   end
 
   resource "linkify-it-py" do
-    url "https://files.pythonhosted.org/packages/31/9f/944a9eba0883a252ff71f5dcface420ceb0037d5394b51740e3c2d7ca96f/linkify_it_py-2.2.2-py3-none-any.whl"
-    sha256 "224df954e0a9409b6ec36ce0968edb9c1c882e1ba76ba0523b29065d5bedc3cd"
+    url "https://files.pythonhosted.org/packages/fe/e2/e26daa8172ea1ca04bb6e1f54985f3089b5b1a565de84a0a1b7e28a91c3d/linkify_it_py-2.2.3-py3-none-any.whl"
+    sha256 "6f559c39c0a40dcb935f3b1e98c7ee6c82d9f1fe6da4d17bdc7be6276b1a647f"
   end
 
   resource "markdown-it-py" do
@@ -49,8 +49,8 @@ class SyncRoms < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/7f/ce/807b8c140698bef8dcd0d878ac05772db37971ba7c31f735aaba62632987/platformdirs-4.15.1-py3-none-any.whl"
-    sha256 "0240841bd188c9faa801d410c660650f3996f9e88c630ac94a3e7d9649f0b630"
+    url "https://files.pythonhosted.org/packages/f3/6a/0fa5bfa0587d7d9285b6d07bfbd1b27bd73cfd934119bd58998e77550c4d/platformdirs-4.16.0-py3-none-any.whl"
+    sha256 "b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18"
   end
 
   resource "pygments" do
@@ -69,8 +69,8 @@ class SyncRoms < Formula
   end
 
   resource "s3transfer" do
-    url "https://files.pythonhosted.org/packages/8a/ed/8594f59638e7c96391c6faa86ed7ff69c08ee18cc384af3cfcb374b711ab/s3transfer-0.19.4-py3-none-any.whl"
-    sha256 "9c2dbe1969cf080cbe1da01a99e96875c790dd4c98cfcc87b6f78a88b7b1d34b"
+    url "https://files.pythonhosted.org/packages/00/a2/a963e6be366a7252a6a503a6871f6e10d0838ac305ae6371b056dfb487a8/s3transfer-0.19.5-py3-none-any.whl"
+    sha256 "0b4f8516a5dda809eba31d0838da0222a267363f9d7666fb7f8e03aeed69790f"
   end
 
   resource "textual" do
