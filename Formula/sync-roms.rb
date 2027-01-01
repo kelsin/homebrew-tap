@@ -3,8 +3,8 @@ class SyncRoms < Formula
 
   desc "Download ROMs and BIOS files from an S3 bucket onto handheld SD cards"
   homepage "https://github.com/kelsin/sync-roms"
-  url "https://github.com/kelsin/sync-roms/releases/download/v7.17.0/sync_roms-7.17.0.tar.gz"
-  sha256 "f6e86143eb03597773d8fa02fa1b953648957a67ae572980d8b7ec991ae5b5be"
+  url "https://github.com/kelsin/sync-roms/releases/download/v7.18.0/sync_roms-7.18.0.tar.gz"
+  sha256 "9b0e9400af56d095fe0e5194c478f9dabd2a1835161a791447104ae2ec614fd2"
   license :cannot_represent
 
   depends_on "cryptography"
@@ -14,13 +14,13 @@ class SyncRoms < Formula
   pypi_packages exclude_packages: %w[cryptography pillow]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/d4/57/038ac933cbcfef4d9bd52c952f2eb1fd6d00cae7caa55ec7f768155a2327/boto3-1.45.6-py3-none-any.whl"
-    sha256 "c74d218881508c21cd38632e5dad9e916b5c6a85527d210fdf8450cc9e399faf"
+    url "https://files.pythonhosted.org/packages/82/e9/ded9d29041ee3c66440f3adb57893b988d510d2d03517cba95960d231dd8/boto3-1.45.11-py3-none-any.whl"
+    sha256 "288727074da59b1950d4ad9c849511e3240a4d8fc8ab52e15fc01cd417ad0268"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/0d/67/b9d2c539eb207be40f02c85bfbf95e4ce1191d4cf1c7b0a8211575c3cfee/botocore-1.45.6-py3-none-any.whl"
-    sha256 "60cb9947081ac55aff1c9a8de6adfb5e54a3684d927719c76ced6a3112d9c846"
+    url "https://files.pythonhosted.org/packages/83/8b/67ad866223fb88a1f6d30a6f5316a42eeb257366ac2d015c23c2a0cfaa78/botocore-1.45.11-py3-none-any.whl"
+    sha256 "43607ae241b05d5e1b71898ab635a921b42a09bdd91f0406389d4395ed552475"
   end
 
   resource "jmespath" do
@@ -54,8 +54,8 @@ class SyncRoms < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl"
-    sha256 "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    url "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl"
+    sha256 "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6"
   end
 
   resource "python-dateutil" do
